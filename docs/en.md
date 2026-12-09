@@ -129,3 +129,5 @@ commands to `/api/entities/<activity>/command`. Nothing goes to the Internet.
 JavaScript port of
 [pyUnfoldedCircleRemote](https://github.com/jackjpowell/py-unfolded-circle)
 (MIT), the library of the Home Assistant integration by Jack Powell.
+
+Unfolded Circle, Remote Two and Remote 3, and their logos, are trademarks of Unfolded Circle ApS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Unfolded Circle ApS.

@@ -77,6 +77,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0 (see [LICENSE](LICENSE)); the logic ported from
 pyUnfoldedCircleRemote (MIT) is listed in
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Unfolded Circle, Remote Two
-and Remote 3 are trademarks of their owner; this project is not affiliated
-with Unfolded Circle.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Unfolded Circle, Remote Two and Remote 3, and their logos, are trademarks of Unfolded Circle ApS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Unfolded Circle ApS.

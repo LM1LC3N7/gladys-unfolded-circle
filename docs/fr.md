@@ -137,3 +137,5 @@ d'activité à `/api/entities/<activité>/command`. Rien ne part vers Internet.
 Port en JavaScript de
 [pyUnfoldedCircleRemote](https://github.com/jackjpowell/py-unfolded-circle)
 (MIT), la bibliothèque de l'intégration Home Assistant de Jack Powell.
+
+Unfolded Circle, Remote Two et Remote 3, ainsi que leurs logos, sont des marques d'Unfolded Circle ApS. Cette intégration est non officielle, sans lien avec Unfolded Circle ApS ni approuvée par Unfolded Circle ApS.

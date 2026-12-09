@@ -52,3 +52,5 @@ SOFTWARE.
 (Apache-2.0) is installed from npm, with its own licence in
 `node_modules/@gladysassistant/integration-sdk/LICENSE`; none of its code is
 copied here.
+
+Unfolded Circle, Remote Two and Remote 3, and their logos, are trademarks of Unfolded Circle ApS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Unfolded Circle ApS.

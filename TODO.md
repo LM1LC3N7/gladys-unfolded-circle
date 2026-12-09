@@ -156,3 +156,4 @@ up to date at the end of every milestone.
   `docker_image` tag, set by hand at milestone 1: the one exception to
   "versions belong to the Release workflow", because the template's 1.0.0 and
   its image were someone else's. The first patch release gives 0.1.1.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = inline SVG (white mark, dark card) of the header of https://www.unfoldedcircle.com, unmodified. https://www.unfoldedcircle.com/legal: trademarks are property of their respective owners, no logo rule. Owner read in the footer: Unfolded Circle ApS (also assumed for Remote Two and Remote 3).
